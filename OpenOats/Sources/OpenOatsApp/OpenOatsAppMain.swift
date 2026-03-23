@@ -8,11 +8,13 @@ struct OpenOatsApp: App {
         OpenOatsRootApp().body
     }
 }
-#else
+#elseif os(Windows)
 @main
 struct OpenOatsAppWindows {
     static func main() {
         print("OpenOats is currently only supported on macOS.")
     }
 }
+#else
+#error("Unsupported platform")
 #endif
