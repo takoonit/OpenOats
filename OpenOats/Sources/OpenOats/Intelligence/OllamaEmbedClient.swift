@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 
 /// Client for Ollama's OpenAI-compatible embeddings endpoint.
@@ -66,3 +67,5 @@ actor OllamaEmbedClient {
         }
     }
 }
+
+#endif

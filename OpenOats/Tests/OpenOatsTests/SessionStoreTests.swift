@@ -1,3 +1,4 @@
+#if os(macOS)
 import XCTest
 @testable import OpenOatsKit
 
@@ -228,3 +229,5 @@ final class SessionStoreTests: XCTestCase {
         XCTAssertNil(decoded.refinedText)
     }
 }
+
+#endif

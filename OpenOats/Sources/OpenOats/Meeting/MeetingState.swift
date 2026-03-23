@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 
 // MARK: - Meeting State
@@ -67,3 +68,5 @@ func transition(from state: MeetingState, on event: MeetingEvent) -> MeetingStat
         return state
     }
 }
+
+#endif

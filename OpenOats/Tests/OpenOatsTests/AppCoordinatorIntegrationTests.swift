@@ -1,3 +1,4 @@
+#if os(macOS)
 import XCTest
 @testable import OpenOatsKit
 
@@ -89,3 +90,5 @@ final class AppCoordinatorIntegrationTests: XCTestCase {
         XCTAssertFalse(persisted?.hasNotes ?? true)
     }
 }
+
+#endif

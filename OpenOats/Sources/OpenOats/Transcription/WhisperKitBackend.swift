@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 
 /// Transcription backend for WhisperKit models (base and small variants).
@@ -51,3 +52,5 @@ final class WhisperKitBackend: TranscriptionBackend, @unchecked Sendable {
         return try await whisperManager.transcribe(samples, previousContext: previousContext)
     }
 }
+
+#endif

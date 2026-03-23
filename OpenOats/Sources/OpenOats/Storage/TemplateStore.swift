@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 import Observation
 
@@ -255,3 +256,5 @@ final class TemplateStore {
         }
     }
 }
+
+#endif

@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 
 /// Status of a transcription backend's readiness.
@@ -42,3 +43,5 @@ extension TranscriptionBackend {
 enum TranscriptionBackendError: Error {
     case notPrepared
 }
+
+#endif

@@ -1,3 +1,4 @@
+#if os(macOS)
 import AppKit
 import Foundation
 import Observation
@@ -1072,3 +1073,5 @@ enum KeychainHelper {
         SecItemDelete(query as CFDictionary)
     }
 }
+
+#endif

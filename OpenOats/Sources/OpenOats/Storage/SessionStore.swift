@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 
 /// Persists session transcripts as JSONL files with metadata sidecars.
@@ -709,3 +710,5 @@ extension JSONEncoder {
         return encoder
     }()
 }
+
+#endif

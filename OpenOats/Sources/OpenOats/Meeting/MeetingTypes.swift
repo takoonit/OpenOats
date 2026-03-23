@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 
 // MARK: - Meeting App Detection
@@ -80,3 +81,5 @@ struct MeetingMetadata: Sendable, Equatable, Codable {
         )
     }
 }
+
+#endif

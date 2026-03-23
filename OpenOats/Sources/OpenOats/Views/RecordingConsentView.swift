@@ -1,3 +1,4 @@
+#if os(macOS)
 import SwiftUI
 
 /// Modal sheet requiring users to acknowledge their obligation to comply with
@@ -106,3 +107,5 @@ struct RecordingConsentView: View {
         }
     }
 }
+
+#endif

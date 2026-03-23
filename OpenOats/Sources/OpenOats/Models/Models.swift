@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 import SwiftUI
 
@@ -342,3 +343,5 @@ struct SessionSidecar: Codable, Sendable {
     let index: SessionIndex
     var notes: EnhancedNotes?
 }
+
+#endif

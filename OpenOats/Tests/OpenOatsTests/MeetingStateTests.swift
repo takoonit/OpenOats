@@ -1,3 +1,4 @@
+#if os(macOS)
 import XCTest
 @testable import OpenOatsKit
 
@@ -540,3 +541,5 @@ final class MeetingStateTests: XCTestCase {
         XCTAssertEqual(decoded, entry)
     }
 }
+
+#endif

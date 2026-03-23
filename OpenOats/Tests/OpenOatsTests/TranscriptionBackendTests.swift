@@ -1,3 +1,4 @@
+#if os(macOS)
 import XCTest
 @testable import OpenOatsKit
 
@@ -167,3 +168,5 @@ private final class MockTranscriptionBackend: TranscriptionBackend, @unchecked S
         return "mock transcription"
     }
 }
+
+#endif

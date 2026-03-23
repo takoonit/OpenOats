@@ -1,3 +1,4 @@
+#if os(macOS)
 import SwiftUI
 
 struct ControlBar: View {
@@ -131,3 +132,5 @@ struct AudioLevelView: View {
         .animation(.easeOut(duration: 0.08), value: level)
     }
 }
+
+#endif

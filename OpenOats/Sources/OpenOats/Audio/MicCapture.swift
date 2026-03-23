@@ -1,3 +1,4 @@
+#if os(macOS)
 @preconcurrency import AVFoundation
 import CoreAudio
 import Foundation
@@ -427,3 +428,5 @@ final class SyncBool: @unchecked Sendable {
         set { lock.withLock { _value = newValue } }
     }
 }
+
+#endif

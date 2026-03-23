@@ -1,3 +1,4 @@
+#if os(macOS)
 /// WhisperKit CoreML Benchmark
 /// Tests whisper models (small, large-v3-turbo) against multilingual audio samples.
 /// Measures WER and CER using the same ground truth as the Python benchmark.
@@ -314,3 +315,5 @@ Task {
     exit(0)
 }
 dispatchMain()
+
+#endif

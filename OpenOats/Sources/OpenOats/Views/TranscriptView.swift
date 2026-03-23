@@ -1,3 +1,4 @@
+#if os(macOS)
 import SwiftUI
 
 struct TranscriptView: View {
@@ -186,3 +187,5 @@ extension Color {
     static let themColor = Color(red: 0.82, green: 0.6, blue: 0.3)     // warm amber
     static let accentTeal = Color(red: 0.15, green: 0.55, blue: 0.55)  // deep teal
 }
+
+#endif

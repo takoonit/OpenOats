@@ -1,3 +1,4 @@
+#if os(macOS)
 import FluidAudio
 import Foundation
 import os
@@ -86,3 +87,5 @@ actor DiarizationManager {
         diarizer.reset()
     }
 }
+
+#endif

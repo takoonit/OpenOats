@@ -1,3 +1,4 @@
+#if os(macOS)
 import SwiftUI
 
 struct OnboardingView: View {
@@ -108,3 +109,5 @@ struct OnboardingView: View {
         }
     }
 }
+
+#endif

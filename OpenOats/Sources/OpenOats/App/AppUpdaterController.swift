@@ -1,3 +1,4 @@
+#if os(macOS)
 import AppKit
 import Sparkle
 
@@ -164,3 +165,5 @@ private final class AppUpdaterDelegateProxy: NSObject, SPUUpdaterDelegate {
         owner?.handleUpdateCycleFinished()
     }
 }
+
+#endif

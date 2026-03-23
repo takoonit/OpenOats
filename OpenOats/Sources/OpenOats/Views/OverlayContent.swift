@@ -1,3 +1,4 @@
+#if os(macOS)
 import SwiftUI
 
 /// Content displayed in the floating overlay panel.
@@ -58,3 +59,5 @@ struct OverlayContent: View {
         .background(.ultraThinMaterial)
     }
 }
+
+#endif

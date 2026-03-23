@@ -1,3 +1,4 @@
+#if os(macOS)
 @preconcurrency import AVFoundation
 import FluidAudio
 import os
@@ -494,3 +495,5 @@ extension JSONDecoder {
         return decoder
     }()
 }
+
+#endif

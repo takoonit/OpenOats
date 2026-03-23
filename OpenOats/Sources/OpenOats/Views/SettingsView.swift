@@ -1,3 +1,4 @@
+#if os(macOS)
 import SwiftUI
 import CoreAudio
 import LaunchAtLogin
@@ -623,3 +624,5 @@ private struct IconPickerGrid: View {
         }
     }
 }
+
+#endif

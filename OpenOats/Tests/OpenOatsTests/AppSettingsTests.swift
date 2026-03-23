@@ -1,3 +1,4 @@
+#if os(macOS)
 import XCTest
 @testable import OpenOatsKit
 
@@ -142,3 +143,5 @@ final class AppSettingsTests: XCTestCase {
         settings.kbFolderPath = originalPath
     }
 }
+
+#endif

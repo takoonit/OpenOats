@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 import WhisperKit
 import os
@@ -109,3 +110,5 @@ final class WhisperKitManager: @unchecked Sendable {
         }
     }
 }
+
+#endif

@@ -1,3 +1,4 @@
+#if os(macOS)
 import AVFoundation
 import CoreAudio
 import FluidAudio
@@ -813,3 +814,5 @@ final class TranscriptionEngine {
         }
     }
 }
+
+#endif

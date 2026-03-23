@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 
 enum TextSimilarity {
@@ -21,3 +22,5 @@ enum TextSimilarity {
         return Double(intersection) / Double(union)
     }
 }
+
+#endif

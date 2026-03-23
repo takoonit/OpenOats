@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 
 /// Auto-saves transcripts as plain text files to a configurable folder.
@@ -89,3 +90,5 @@ actor TranscriptLogger {
         onWriteError?(message)
     }
 }
+
+#endif

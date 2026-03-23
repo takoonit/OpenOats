@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 import Observation
 import os
@@ -296,3 +297,5 @@ final class TranscriptCleanupEngine {
         return updated
     }
 }
+
+#endif

@@ -1,3 +1,4 @@
+#if os(macOS)
 import FluidAudio
 import Foundation
 
@@ -65,3 +66,5 @@ final class ParakeetBackend: TranscriptionBackend, @unchecked Sendable {
         return result.text.trimmingCharacters(in: .whitespacesAndNewlines)
     }
 }
+
+#endif
