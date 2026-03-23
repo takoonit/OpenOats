@@ -1,3 +1,4 @@
+#if os(macOS)
 @preconcurrency import AVFoundation
 import AudioToolbox
 import CoreAudio
@@ -427,3 +428,5 @@ final class SystemAudioCapture: @unchecked Sendable {
         }
     }
 }
+
+#endif

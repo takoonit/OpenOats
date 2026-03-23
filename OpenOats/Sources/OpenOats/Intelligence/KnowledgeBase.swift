@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 import CryptoKit
 
@@ -535,3 +536,5 @@ final class KnowledgeBase {
         return hash.compactMap { String(format: "%02x", $0) }.joined()
     }
 }
+
+#endif

@@ -1,3 +1,4 @@
+#if os(macOS)
 @preconcurrency import AVFoundation
 
 /// Records mic and system audio to temporary CAF files during a session,
@@ -420,3 +421,5 @@ final class AudioRecorder: @unchecked Sendable {
         }
     }
 }
+
+#endif

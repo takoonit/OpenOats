@@ -1,3 +1,4 @@
+#if os(macOS)
 import SwiftUI
 import CoreAudio
 
@@ -700,3 +701,5 @@ struct ContentView: View {
         }
     }
 }
+
+#endif

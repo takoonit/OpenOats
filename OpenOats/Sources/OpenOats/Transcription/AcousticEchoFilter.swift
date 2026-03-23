@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 
 /// Shared acoustic echo suppression logic.
@@ -59,3 +60,5 @@ enum AcousticEchoFilter {
         return wordCount >= minimumWordCount || normalizedText.count >= minimumCharacterCount
     }
 }
+
+#endif

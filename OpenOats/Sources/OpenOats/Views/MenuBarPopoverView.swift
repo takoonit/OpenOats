@@ -1,3 +1,4 @@
+#if os(macOS)
 import SwiftUI
 
 struct MenuBarPopoverView: View {
@@ -173,3 +174,5 @@ struct MenuBarPopoverView: View {
         elapsedSeconds = 0
     }
 }
+
+#endif

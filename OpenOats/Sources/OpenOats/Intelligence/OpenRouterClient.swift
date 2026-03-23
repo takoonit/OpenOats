@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 
 /// Streaming OpenAI-compatible client for OpenRouter API (and Ollama via OpenAI-compatible endpoint).
@@ -161,3 +162,5 @@ actor OpenRouterClient {
         }
     }
 }
+
+#endif

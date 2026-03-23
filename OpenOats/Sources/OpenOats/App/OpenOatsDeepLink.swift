@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 
 enum OpenOatsDeepLink {
@@ -34,3 +35,5 @@ enum OpenOatsDeepLink {
         return trimmedPath.isEmpty ? nil : trimmedPath
     }
 }
+
+#endif

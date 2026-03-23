@@ -1,3 +1,4 @@
+#if os(macOS)
 import XCTest
 @testable import OpenOatsKit
 
@@ -261,3 +262,5 @@ final class MeetingDetectorTests: XCTestCase {
         source.finish()
     }
 }
+
+#endif

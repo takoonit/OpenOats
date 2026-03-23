@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 import Observation
 
@@ -258,3 +259,5 @@ final class AppRuntime {
     - Report initial results after two weeks.
     """
 }
+
+#endif

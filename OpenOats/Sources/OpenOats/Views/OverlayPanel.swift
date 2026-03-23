@@ -1,3 +1,4 @@
+#if os(macOS)
 import AppKit
 import SwiftUI
 
@@ -64,3 +65,5 @@ final class OverlayManager: ObservableObject {
         panel?.isVisible == true
     }
 }
+
+#endif

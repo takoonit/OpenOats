@@ -1,3 +1,4 @@
+#if os(macOS)
 import XCTest
 @testable import OpenOatsKit
 
@@ -552,3 +553,5 @@ final class MarkdownMeetingWriterTests: XCTestCase {
         XCTAssertTrue(hasTimezone, "ISO 8601 date should include timezone: \(result)")
     }
 }
+
+#endif

@@ -1,3 +1,4 @@
+#if os(macOS)
 import AppKit
 import Observation
 import SwiftUI
@@ -92,3 +93,5 @@ final class MenuBarController {
         statusItem.button?.image?.isTemplate = true
     }
 }
+
+#endif

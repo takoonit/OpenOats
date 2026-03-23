@@ -1,3 +1,4 @@
+#if os(macOS)
 import SwiftUI
 import Sparkle
 
@@ -27,3 +28,5 @@ final class CheckForUpdatesViewModel: ObservableObject {
             .assign(to: &$canCheckForUpdates)
     }
 }
+
+#endif

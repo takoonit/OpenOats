@@ -1,3 +1,4 @@
+#if os(macOS)
 import SwiftUI
 import OpenOatsKit
 
@@ -7,3 +8,13 @@ struct OpenOatsApp: App {
         OpenOatsRootApp().body
     }
 }
+#elseif os(Windows)
+@main
+struct OpenOatsAppWindows {
+    static func main() {
+        print("OpenOats is currently only supported on macOS.")
+    }
+}
+#else
+#error("Unsupported platform")
+#endif

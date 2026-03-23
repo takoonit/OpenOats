@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 import Observation
 
@@ -680,3 +681,5 @@ final class SuggestionEngine {
         return s.trimmingCharacters(in: .whitespacesAndNewlines)
     }
 }
+
+#endif

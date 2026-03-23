@@ -1,3 +1,4 @@
+#if os(macOS)
 import SwiftUI
 
 /// Compact vertical bar displayed during active meetings.
@@ -125,3 +126,5 @@ private struct Triangle: Shape {
         return path
     }
 }
+
+#endif

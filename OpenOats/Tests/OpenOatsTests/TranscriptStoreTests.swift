@@ -1,3 +1,4 @@
+#if os(macOS)
 import XCTest
 @testable import OpenOatsKit
 
@@ -181,3 +182,5 @@ final class TranscriptStoreTests: XCTestCase {
         XCTAssertEqual(store.volatileThemText, "partial them input")
     }
 }
+
+#endif

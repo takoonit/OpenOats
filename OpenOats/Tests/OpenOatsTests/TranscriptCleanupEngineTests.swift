@@ -1,3 +1,4 @@
+#if os(macOS)
 import XCTest
 @testable import OpenOatsKit
 
@@ -168,3 +169,5 @@ final class TranscriptCleanupEngineTests: XCTestCase {
         XCTAssertEqual(halfOf4, 2, "Integer division: 4/2 = 2, so 2 failures tolerated, 3 triggers error")
     }
 }
+
+#endif

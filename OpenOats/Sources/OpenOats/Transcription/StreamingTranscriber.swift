@@ -1,3 +1,4 @@
+#if os(macOS)
 @preconcurrency import AVFoundation
 import FluidAudio
 import os
@@ -244,3 +245,5 @@ final class StreamingTranscriber: @unchecked Sendable {
         ))
     }
 }
+
+#endif

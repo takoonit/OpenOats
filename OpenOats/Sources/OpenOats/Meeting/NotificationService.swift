@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 import UserNotifications
 
@@ -196,3 +197,5 @@ final class NotificationService: NSObject, UNUserNotificationCenterDelegate {
         completionHandler([.banner, .sound])
     }
 }
+
+#endif

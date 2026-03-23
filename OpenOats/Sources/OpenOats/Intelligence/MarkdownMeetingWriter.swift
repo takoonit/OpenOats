@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 import os
 
@@ -649,3 +650,5 @@ enum MarkdownMeetingWriter {
         return nil
     }
 }
+
+#endif

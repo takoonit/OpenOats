@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 
 /// Refines utterances by cleaning up filler words and fixing punctuation via LLM.
@@ -175,3 +176,5 @@ actor TranscriptRefinementEngine {
         }
     }
 }
+
+#endif

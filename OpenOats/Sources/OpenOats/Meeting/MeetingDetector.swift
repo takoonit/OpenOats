@@ -1,3 +1,4 @@
+#if os(macOS)
 import AppKit
 import CoreAudio
 import Foundation
@@ -295,3 +296,5 @@ actor MeetingDetector {
         MeetingAppEntry(bundleID: "com.google.Chrome.app.kjgfgldnnfobanmcafgkdilakhehfkbm", displayName: "Google Meet (PWA)"),
     ]
 }
+
+#endif

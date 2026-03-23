@@ -1,3 +1,4 @@
+#if os(macOS)
 import XCTest
 @testable import OpenOatsKit
 
@@ -137,3 +138,5 @@ final class KnowledgeBaseTests: XCTestCase {
         XCTAssertEqual(decoded.score, 0.8, accuracy: 0.001)
     }
 }
+
+#endif

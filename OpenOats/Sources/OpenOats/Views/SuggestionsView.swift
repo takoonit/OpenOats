@@ -1,3 +1,4 @@
+#if os(macOS)
 import SwiftUI
 
 struct SuggestionsView: View {
@@ -191,3 +192,5 @@ private struct SuggestionCard: View {
         .clipShape(RoundedRectangle(cornerRadius: 8))
     }
 }
+
+#endif

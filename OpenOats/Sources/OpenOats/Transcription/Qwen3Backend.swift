@@ -1,3 +1,4 @@
+#if os(macOS)
 import FluidAudio
 import Foundation
 
@@ -45,3 +46,5 @@ final class Qwen3Backend: TranscriptionBackend, @unchecked Sendable {
         return Qwen3AsrConfig.Language(from: languageCode)
     }
 }
+
+#endif

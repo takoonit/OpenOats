@@ -1,3 +1,4 @@
+#if os(macOS)
 import SwiftUI
 
 struct TranscriptWindowView: View {
@@ -47,3 +48,5 @@ struct TranscriptWindowView: View {
         NSPasteboard.general.setString(lines.joined(separator: "\n"), forType: .string)
     }
 }
+
+#endif

@@ -1,3 +1,4 @@
+#if os(macOS)
 import Foundation
 
 /// REST client for Voyage AI embeddings and reranking APIs.
@@ -143,3 +144,5 @@ actor VoyageClient {
         }
     }
 }
+
+#endif
